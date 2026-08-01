@@ -1,1 +1,20 @@
 
+<!DOCTYPE html><html lang="hi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English Bol - 30 Din Challenge</title><style>body{font-family:Poppins;background:#f0faff;}header{background:#0077b6;color:#fff;padding:14px;text-align:center;}
+.card{background:#fff;padding:14px;margin:10px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.1);}
+.btn{background:#0077b6;color:#fff;border:none;padding:10px 14px;border-radius:8px;}</style></head><body>
+<header><h2>🗣️ English Bol</h2><p>Roz 1 Vakya - 30 Din me Fluent</p></header>
+<div class="card"><h3>Din 1: Greeting</h3>
+<p><b>Hindi:</b> Namaste, aap kaise hain?</p>
+<p><b>English:</b> Hello, how are you?</p>
+<button class="btn" onclick="speak('Hello, how are you?')">🔊 Suno</button>
+<button class="btn" onclick="alert('Shabash! Practice karo')">Practice</button></div>
+<div class="card"><h3>AI Teacher</h3><input id="hindi" placeholder="Hindi me likho"><button class="btn" onclick="translate()">English Banao</button><p id="out"></p></div>
+<footer style="text-align:center;font-size:11px;padding:20px;">
+<b>README:</b> Roz 10 min do.<br><b>SIGNATURE:</b> By Chandan Jha | 2026<br>
+<b>MIT LICENSE:</b> Free.<br><b>DISCLAIMER:</b> Practice se hi sudhar hoga.
+</footer><script>
+function speak(t){alert('Voice: '+t)} 
+function translate(){out.innerHTML='English: '+hindi.value}
+// Future: Voice Recognition, Daily Reminder, Quiz
+</script></body></html>
